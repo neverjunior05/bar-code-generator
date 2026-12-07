@@ -1,0 +1,6 @@
+{
+  "name": "Barform",
+  "description": "Modern 1D barcode generator with live SVG/PNG export, batch creation, and customizable style configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
